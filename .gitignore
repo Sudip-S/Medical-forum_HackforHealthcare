@@ -1,0 +1,9 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.sqlite3
+*.sqlite3-*
+*.pyc
+forum/media/
+forum/static/
