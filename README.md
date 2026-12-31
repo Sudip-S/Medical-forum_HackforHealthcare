@@ -4,11 +4,11 @@
 
 [View the showcase](https://sudip-s.github.io/TeamSpring/) · [Browse the Django source](forum/) · [Mausam Basnet’s original repository](https://github.com/basnetmausam/forum-django)
 
-Team Spring built a prototype where healthcare workers could ask colleagues about everyday challenges. Users could post a question, organize discussions by category or tag, search by title and reply in a thread.
+Team Spring built a prototype where healthcare workers could ask colleagues and other experienced health professionals about problems, everyday challenges. Users could post a question, organize discussions by category or tag, search by title and reply in a thread. This could also potentially help in reducing the misdiagnosis and delayed diagnosis and ultimately saving lives. 
 
 ## Team and source
 
-Mausam Basnet led the team and maintained the original Django repository. Bhawana Sen, Ashutosh Sedhai and Sudip Seth were team members.
+Mausam Basnet led the team and maintained the original Django repository with team members Sudip seth, Bhawana Sen and Ashutosh Sedhai.
 
 The [forum directory](forum/) preserves the web source with Mausam Basnet’s permission and the upstream Git history. Its contents match [upstream commit 98338ac](https://github.com/basnetmausam/forum-django/tree/98338ac0885f5018704984cf2b7f4aed7b139c7f). The [July 2022 README](https://github.com/basnetmausam/forum-django/blob/783f4cd/README.md) includes an earlier acknowledgement to @eticialima. This archive adds no new license to third-party work.
 
